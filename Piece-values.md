@@ -28,6 +28,17 @@ p 1.00
 k 0.00
 move 0.07
 ```
+# Antichess
+```
+r 0.19
+n -0.08
+k -0.12
+q -0.17
+p -0.22
+b -0.34
+move -0.40
+```
+Note: these are raw piece values without normalization to pawns.
 # Xiangqi
 ```
 r 11.13
