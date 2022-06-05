@@ -52,15 +52,26 @@ move 0.03
 ```
 # Janggi
 ```
-r 5.78
-c 2.76
-n 2.38
-a 1.63
-b 1.38
-p 1.00
+r 11.57
+c 5.52
+n 4.76
+a 3.25
+b 2.77
+p 2.00
 k 0.00
-move 0.01
+move 0.02
 ```
+For comparison, the Janggi rules use a counting system based on https://en.wikipedia.org/wiki/Janggi#Miscellaneous_rules.
+
+Piece |	Points
+-----| ---
+chariots	| 13
+cannons	| 7
+horses	| 5
+elephants	| 3
+guards	| 3
+soldiers	| 2
+
 # Makruk
 ```
 r 5.84
