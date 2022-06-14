@@ -8,15 +8,46 @@ p 1.00
 k 0.00
 move 0.01
 ```
+With game phase
+```
+Phase 1 of 2
+Q 9.35
+R 3.99
+B 2.90
+N 2.76
+P 1.00
+K 0.00
+move 0.01
+
+Phase 2 of 2
+Q 9.21
+R 4.58
+B 3.00
+N 2.83
+P 1.00
+K 0.00
+move 0.00
+```
+
 # Atomic
 ```
-q 5.57
-r 2.72
-b 1.92
-n 1.53
-p 1.00
-k 0.00
-move 0.05
+Phase 1 of 2
+Q 6.02
+R 2.24
+B 2.19
+N 1.56
+P 1.00
+K 0.00
+move 0.07
+
+Phase 2 of 2
+Q 4.44
+R 2.56
+B 1.66
+N 1.62
+P 1.00
+K 0.00
+move 0.04
 ```
 # Crazyhouse
 ```
@@ -30,13 +61,23 @@ move 0.07
 ```
 # Antichess
 ```
-r 0.19
-n -0.08
-k -0.12
-q -0.17
-p -0.22
-b -0.34
-move -0.40
+Phase 1 of 2
+K 0.23
+P -0.13
+N -0.15
+Q -0.17
+B -0.41
+R -0.49
+move -0.24
+
+Phase 2 of 2
+R 0.49
+N -0.01
+K -0.21
+B -0.27
+P -0.33
+Q -0.40
+move -0.56
 ```
 Note: these are raw piece values without normalization to pawns.
 # Xiangqi
