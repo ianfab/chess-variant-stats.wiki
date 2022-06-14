@@ -41,25 +41,47 @@ move -0.40
 Note: these are raw piece values without normalization to pawns.
 # Xiangqi
 ```
-r 11.13
-n 4.22
-c 4.04
-a 1.16
-p 1.04
-b 1.00
-k 0.00
-move 0.03
+Phase 1 of 2
+R 10.30
+C 4.33
+N 3.94
+A 1.50
+B 1.25
+P 1.00
+K 0.00
+move 0.04
+
+Phase 2 of 2
+R 14.19
+N 6.58
+C 6.14
+P 1.85
+B 1.06
+A 1.00
+K 0.00
+move 0.02
 ```
 # Janggi
 ```
-r 11.57
-c 5.52
-n 4.76
-a 3.25
-b 2.77
-p 2.00
-k 0.00
-move 0.02
+Phase 1 of 2
+R 12.75
+C 6.08
+N 5.01
+A 3.97
+B 2.53
+P 2.00
+K 0.00
+move 0.04
+
+Phase 2 of 2
+R 10.52
+C 4.88
+N 4.58
+B 3.28
+A 2.64
+P 2.00
+K 0.00
+move 0.01
 ```
 For comparison, the Janggi rules use a counting system based on https://en.wikipedia.org/wiki/Janggi#Miscellaneous_rules.
 
@@ -71,6 +93,25 @@ horses	| 5
 elephants	| 3
 guards	| 3
 soldiers	| 2
+
+# Shogi
+```
++R 18.71
++B 14.62
+R 10.26
+B 9.39
+G 7.96
+S 6.37
++S 5.75
++L 5.13
++P 5.04
++N 4.37
+N 3.34
+L 1.91
+P 1.00
+K 0.00
+move 0.36
+```
 
 # Makruk
 ```
