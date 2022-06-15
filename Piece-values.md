@@ -80,6 +80,28 @@ Q -0.40
 move -0.56
 ```
 Note: these are raw piece values without normalization to pawns.
+
+# Makruk
+```
+Phase 1 of 2
+R 6.67
+N 3.72
+S 2.28
+M 1.86
+P 1.00
+K 0.00
+move 0.01
+
+Phase 2 of 2
+R 6.29
+N 3.84
+S 2.65
+M 1.83
+P 1.00
+K 0.00
+move 0.01
+```
+
 # Xiangqi
 ```
 Phase 1 of 2
@@ -193,26 +215,6 @@ K 0.00
 move 0.25
 ```
 
-# Makruk
-```
-Phase 1 of 2
-R 6.67
-N 3.72
-S 2.28
-M 1.86
-P 1.00
-K 0.00
-move 0.01
-
-Phase 2 of 2
-R 6.29
-N 3.84
-S 2.65
-M 1.83
-P 1.00
-K 0.00
-move 0.01
-```
 # Chak
 ```
 j 10.49
